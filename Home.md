@@ -1,7 +1,7 @@
 ## TODO
 
 * [ ] error handling & safety checks
-* [ ] validate `params`
+* [x] validate `params`
 * [ ] a version that uses ImmutableJs
 
 ### Questions
