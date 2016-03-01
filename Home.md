@@ -1,9 +1,9 @@
 ## TODO
 
-* [ ] error handling & safety checks
+* [x] error handling & safety checks
 * [x] validate `params`
-* [ ] a version that uses ImmutableJs
-* [ ] example app: editing of players using `toggleProperty`
+* [x] a version that uses ImmutableJs
+* [x] example app: editing of players using `toggleProperty`
 
 ### Questions
 
