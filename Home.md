@@ -10,3 +10,4 @@
 
 * what to do to errors inside the reducer?
 * should `undefined` be an acceptable state for listreducer denoting that the state has not yet been retrieved from an API?
+* should `Immutable.Record` be used instead of `Immutable.Map`? How would the user initialize the state in this case? With some helpers from listreducer?
